@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="everyday_hub.db" />
+    <exclude domain="database" path="everyday_hub.db-wal" />
+    <exclude domain="database" path="everyday_hub.db-shm" />
+    <exclude domain="file" path="datastore/everyday_hub_prefs.preferences_pb" />
+</full-backup-content>
